@@ -1,8 +1,8 @@
-# Controller Session Manager for Playnite
+# Controller Manager for Playnite
 
-Controller Session Manager identifies game controllers, displays their connection and battery status, and protects active Playnite game sessions when a participating controller disconnects.
+Controller Manager identifies game controllers, displays their connection and battery status, tests buttons, sticks, rumble and latency inside Playnite, and protects active game sessions when a participating controller disconnects.
 
-It supports Desktop and Fullscreen workflows, automatic controller handover, local multiplayer sessions, configurable notifications, a disconnect overlay and conservative pause actions.
+It supports Desktop and Fullscreen workflows, the built-in Tester, automatic controller handover, local multiplayer sessions, configurable notifications, a disconnect overlay and conservative pause actions.
 
 ## Choose your language
 
@@ -17,6 +17,17 @@ It supports Desktop and Fullscreen workflows, automatic controller handover, loc
 - [Protección de sesiones](ES-Proteccion-de-Sesiones)
 - [Troubleshooting & FAQ](EN-Troubleshooting-and-FAQ)
 - [Solución de problemas y FAQ](ES-Solucion-de-Problemas-y-Preguntas-Frecuentes)
+
+## Tester
+
+- [Tester hub](EN-Tester) · [Hub del Tester](ES-Tester)
+- [Desktop tester](EN-Desktop-Tester) · [Tester de escritorio](ES-Tester-de-escritorio)
+- [Guided test](EN-Guided-Test) · [Prueba guiada](ES-Prueba-guiada)
+- [Fullscreen tester integration](EN-Fullscreen-Tester-Integration) · [Integración Tester Fullscreen](ES-Integracion-Tester-Fullscreen)
+
+## Themes
+
+- [Theme Integration](EN-Theme-Integration) · [Integración con temas](ES-Integracion-con-Temas)
 
 ## Links
 
