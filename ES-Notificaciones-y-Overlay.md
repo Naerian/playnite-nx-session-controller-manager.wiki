@@ -1,6 +1,6 @@
 # Notificaciones y overlay
 
-Los selectores separan presets del plugin, diseños importados y diseños revisados de creadores. Estos últimos pueden incluir distribución avanzada, fuentes, imágenes, bordes por estado y sonidos; mientras están activos, sus controles quedan bloqueados y atenuados visualmente. Los autores pueden consultar la guía de [Diseños de creadores](ES-Disenos-de-Creadores).
+Los selectores separan presets del plugin, diseños importados y diseños revisados de creadores. Estos últimos pueden incluir distribución avanzada, fuentes, imágenes, bordes por estado y sonidos; mientras están activos, sus controles quedan bloqueados y atenuados visualmente. Los autores pueden consultar la [Wiki específica de Creator Themes](https://github.com/Naerian/controller-manager-creator-themes/wiki).
 
 ## Notificaciones Fullscreen
 

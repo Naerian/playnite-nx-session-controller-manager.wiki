@@ -1,5 +1,7 @@
 # Creator themes for Controller Manager
 
+> **This guide has moved.** Creator designs now have a dedicated repository, catalog, templates and Wiki. Continue with the maintained [Controller Manager Creator Themes Wiki](https://github.com/Naerian/controller-manager-creator-themes/wiki). Designs are submitted there and installed with **Update designs**, without requiring a new plugin release.
+
 Controller Manager can ship complete visual designs for its controller notifications and disconnect overlay. A creator theme is a reviewed, self-contained folder committed to this repository and included in the `.pext` package. It may contain JSON appearance definitions, images, fonts and notification sounds.
 
 This system is intended for Playnite theme authors and visual designers who want Controller Manager to look native to their theme.

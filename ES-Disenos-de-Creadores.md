@@ -1,5 +1,7 @@
 # Diseños de creadores para Controller Manager
 
+> **Esta guía se ha trasladado.** Los diseños de creadores ahora tienen un repositorio, catálogo, plantillas y Wiki propios. Continúa en la [Wiki de Controller Manager Creator Themes](https://github.com/Naerian/controller-manager-creator-themes/wiki). Los diseños se envían allí y se instalan mediante **Actualizar diseños**, sin necesitar una nueva versión del plugin.
+
 Controller Manager puede distribuir diseños visuales completos para sus notificaciones de mando y el overlay de desconexión. Un diseño de creador es una carpeta autónoma, revisada y guardada en este repositorio que se incluye en el paquete `.pext`. Puede contener definiciones JSON, imágenes, fuentes y sonidos.
 
 El sistema está pensado para autores de temas de Playnite y diseñadores que quieran integrar Controller Manager en su lenguaje visual.

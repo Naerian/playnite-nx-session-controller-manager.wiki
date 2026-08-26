@@ -1,6 +1,6 @@
 # Theme integration
 
-Theme authors can also ship reviewed notification, overlay, font and sound adaptations for Controller Manager. See the complete [Creator designs guide](EN-Creator-Designs).
+Theme authors can also publish reviewed notification, overlay, font and sound adaptations through the dedicated [Controller Manager Creator Themes repository and Wiki](https://github.com/Naerian/controller-manager-creator-themes/wiki).
 
 Controller Manager exposes two official layers:
 

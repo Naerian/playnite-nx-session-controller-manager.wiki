@@ -14,7 +14,7 @@
 - [Session Protection](EN-Session-Protection)
 - [Notifications & Overlay](EN-Notifications-and-Overlay)
 - [Theme Integration](EN-Theme-Integration)
-- [Creator designs](EN-Creator-Designs)
+- [Creator designs ↗](https://github.com/Naerian/controller-manager-creator-themes/wiki)
 - [Troubleshooting & FAQ](EN-Troubleshooting-and-FAQ)
 
 ## Español
@@ -33,5 +33,5 @@
 - [Protección de sesiones](ES-Proteccion-de-Sesiones)
 - [Notificaciones y overlay](ES-Notificaciones-y-Overlay)
 - [Integración con temas](ES-Integracion-con-Temas)
-- [Diseños de creadores](ES-Disenos-de-Creadores)
+- [Diseños de creadores ↗](https://github.com/Naerian/controller-manager-creator-themes/wiki)
 - [Solución de problemas y FAQ](ES-Solucion-de-Problemas-y-Preguntas-Frecuentes)

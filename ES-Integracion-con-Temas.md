@@ -1,6 +1,6 @@
 # Integración con temas
 
-Los autores también pueden aportar adaptaciones revisadas de notificaciones, overlay, fuentes y sonidos para Controller Manager. Consulta la guía completa de [Diseños de creadores](ES-Disenos-de-Creadores).
+Los autores también pueden publicar adaptaciones revisadas de notificaciones, overlay, fuentes y sonidos desde el [repositorio y la Wiki específicos de Controller Manager Creator Themes](https://github.com/Naerian/controller-manager-creator-themes/wiki).
 
 Controller Manager ofrece dos capas oficiales:
 
