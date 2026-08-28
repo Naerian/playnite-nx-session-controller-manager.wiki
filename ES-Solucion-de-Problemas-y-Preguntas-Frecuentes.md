@@ -66,6 +66,18 @@ Mide el centro y recomienda una zona muerta, pero no modifica la calibración de
 
 Más detalle del Tester: [Tester](ES-Tester).
 
+## ¿Por qué las vistas previas de Estilos en Desktop no muestran los colores de Aniki Fullscreen?
+
+`TryFindResource` solo ve el tema de Playnite **cargado ahora**. Las paletas de Aniki Fullscreen viven en el proceso Fullscreen. Abre Playnite Fullscreen con ese tema y usa el menú → **Controller Manager** → **Vista previa de notificación** o **Vista previa del overlay**.
+
+## ¿Por qué B sale del tester Fullscreen cuando no hay captura?
+
+B/Atrás lo gestiona el tema de Playnite (Aniki cierra páginas personalizadas). Controller Manager solo suprime B **durante la captura**. Sal de la captura con **LB+RB unos 1 s**. Que B cierre el tester en reposo es el comportamiento esperado.
+
+## ¿Por qué no hay papelera en NarianUX / looks del catálogo?
+
+Los packs del catálogo (**Actualizar diseños**) no se borran desde el selector. La papelera aplica a **perfiles `.pcvisual` importados** y a **`.csmtheme` instalados con Instalar diseño de creador**. Ver [Diseños de creadores](ES-Disenos-de-Creadores).
+
 ## ¿Qué debe incluir una incidencia útil?
 
 Exporta **Avanzado > Informe de soporte** y adjúntalo junto con modo y tema de Playnite, modelo del mando, USB/Bluetooth/dongle, juego, herramientas de remapeo, pasos exactos y resultado esperado frente al real. El informe ya incluye versión, estado anónimo de la sesión y cronología reciente. Añade un diagnóstico HID revisado solo si el problema afecta a detección o batería.

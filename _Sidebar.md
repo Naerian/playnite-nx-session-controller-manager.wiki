@@ -13,8 +13,9 @@
   - [Fullscreen tester integration](EN-Fullscreen-Tester-Integration)
 - [Session Protection](EN-Session-Protection)
 - [Notifications & Overlay](EN-Notifications-and-Overlay)
+- [Creator designs](EN-Creator-Designs)
 - [Theme Integration](EN-Theme-Integration)
-- [Creator designs ↗](https://github.com/Naerian/controller-manager-creator-themes/wiki)
+- [Creator authoring ↗](https://github.com/Naerian/controller-manager-creator-themes/wiki)
 - [Troubleshooting & FAQ](EN-Troubleshooting-and-FAQ)
 
 ## Español
@@ -32,6 +33,7 @@
   - [Integración Tester Fullscreen](ES-Integracion-Tester-Fullscreen)
 - [Protección de sesiones](ES-Proteccion-de-Sesiones)
 - [Notificaciones y overlay](ES-Notificaciones-y-Overlay)
+- [Diseños de creadores](ES-Disenos-de-Creadores)
 - [Integración con temas](ES-Integracion-con-Temas)
-- [Diseños de creadores ↗](https://github.com/Naerian/controller-manager-creator-themes/wiki)
+- [Guía de autores ↗](https://github.com/Naerian/controller-manager-creator-themes/wiki)
 - [Solución de problemas y FAQ](ES-Solucion-de-Problemas-y-Preguntas-Frecuentes)

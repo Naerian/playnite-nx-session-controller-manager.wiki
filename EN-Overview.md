@@ -9,7 +9,7 @@ Controller Manager is a Playnite extension for controller visibility, in-plugin 
 - Shows XInput battery levels without inventing percentages.
 - Provides vibration testing, a full Gamepad Tester tab and read-only HID diagnostics.
 - Adds an adaptive controller and battery shortcut to the Desktop top panel.
-- Shows configurable connection notifications while browsing Fullscreen.
+- Shows configurable connection notifications while browsing Fullscreen, with Looks that can follow live Playnite theme colors.
 - Tracks which controllers actually participate after a game starts.
 - Shows an external overlay when a participating controller disconnects.
 - Supports safe pause-key delivery and optional offline force-pause.

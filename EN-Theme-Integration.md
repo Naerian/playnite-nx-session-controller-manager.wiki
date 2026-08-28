@@ -2,7 +2,9 @@
 
 Theme authors can also publish reviewed notification, overlay, font and sound adaptations through the dedicated [Controller Manager Creator Themes repository and Wiki](https://github.com/Naerian/controller-manager-creator-themes/wiki).
 
-Controller Manager exposes two official layers:
+To make Controller Manager **notifications and the overlay** follow live theme colors (including in-theme palettes such as Aniki packs), ship `ControllerManager/theme-bridge.json` in the Playnite theme. That file is documented on the [Playnite theme color bridge](https://github.com/Naerian/controller-manager-creator-themes/wiki/EN-Playnite-Theme-Bridge) page. OverlayHost is a separate process and cannot inherit the theme ResourceDictionary.
+
+Controller Manager exposes two official layers for **in-Playnite UI** (top panel, tester blocks):
 
 1. **Data API** (`PluginSettings` + `PluginConverter`) — full composition freedom.
 2. **ContentControl elements** — drop-in, resizable shortcuts.

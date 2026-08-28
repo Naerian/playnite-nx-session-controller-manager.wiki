@@ -2,7 +2,9 @@
 
 Los autores también pueden publicar adaptaciones revisadas de notificaciones, overlay, fuentes y sonidos desde el [repositorio y la Wiki específicos de Controller Manager Creator Themes](https://github.com/Naerian/controller-manager-creator-themes/wiki).
 
-Controller Manager ofrece dos capas oficiales:
+Para que las **notificaciones y el overlay** de Controller Manager sigan los colores en vivo del tema (incluidas paletas internas como las de Aniki), incluye `ControllerManager/theme-bridge.json` en el tema de Playnite. El contrato está en [Puente de color del tema](https://github.com/Naerian/controller-manager-creator-themes/wiki/ES-Puente-de-Tema-Playnite). OverlayHost es un proceso aparte y no hereda el ResourceDictionary del tema.
+
+Controller Manager ofrece dos capas oficiales para la **UI dentro de Playnite** (barra superior, bloques del tester):
 
 1. **API de datos** (`PluginSettings` + `PluginConverter`) — libertad total para componer UI.
 2. **Elementos ContentControl** — atajos listos para soltar y redimensionar.

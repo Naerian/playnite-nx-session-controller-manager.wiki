@@ -20,7 +20,7 @@ Open `Add-ons > Extension settings > Generic > Controller Manager`.
 2. Assign optional names and icons, then save.
 3. Use **Probar** to open the Tester tab for that pad, or vibration to identify it physically.
 4. Keep **Advanced > Monitoring** enabled.
-5. Configure the Desktop shortcut, Fullscreen notification and disconnect overlay under **Appearance**.
+5. Configure Looks, the Desktop shortcut, Fullscreen notification and disconnect overlay under **Appearance**. Playnite Fullscreen cannot open plugin settings; use the Playnite menu → **Controller Manager** to preview notification and overlay.
 6. Leave automatic/adaptive protection enabled initially.
 
 If the older **Gamepad Tester** extension is still installed, uninstall it. Both plugins cannot register the same Fullscreen `GamepadTester` theme source.

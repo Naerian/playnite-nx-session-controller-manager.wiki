@@ -20,7 +20,7 @@ Abre `Complementos > Configuración de extensiones > Genérica > Controller Mana
 2. Asigna nombres e iconos opcionales y guarda.
 3. Usa **Probar** para abrir la pestaña Tester de ese mando, o la vibración para identificarlo.
 4. Mantén activa **Avanzado > Monitorización**.
-5. Configura el acceso de Desktop, la notificación Fullscreen y el overlay en **Apariencia**.
+5. Configura Estilos, el acceso de Desktop, la notificación Fullscreen y el overlay en **Apariencia**. Fullscreen no abre los ajustes del plugin; usa el menú de Playnite → **Controller Manager** para previsualizar notificación y overlay.
 6. Conserva inicialmente la protección automática/adaptativa.
 
 Si el complemento antiguo **Gamepad Tester** sigue instalado, desinstálalo. Las dos extensiones no pueden reclamar el mismo `SourceName` Fullscreen `GamepadTester`.

@@ -27,6 +27,8 @@ It supports Desktop and Fullscreen workflows, the built-in Tester, automatic con
 
 ## Themes
 
+- [Notifications & Overlay](EN-Notifications-and-Overlay) · [Notificaciones y overlay](ES-Notificaciones-y-Overlay)
+- [Creator designs](EN-Creator-Designs) · [Diseños de creadores](ES-Disenos-de-Creadores)
 - [Theme Integration](EN-Theme-Integration) · [Integración con temas](ES-Integracion-con-Temas)
 - [Creator Themes Wiki](https://github.com/Naerian/controller-manager-creator-themes/wiki) · dedicated repository, templates and contribution guide
 

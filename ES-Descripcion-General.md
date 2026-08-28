@@ -9,7 +9,7 @@ Controller Manager es una extensión de Playnite para visualizar mandos, probarl
 - Mostrar niveles de batería XInput sin inventar porcentajes.
 - Probar la vibración, abrir la pestaña Tester completa y exportar diagnósticos HID de solo lectura.
 - Añadir un acceso adaptativo con mando y batería a la barra superior de Desktop.
-- Mostrar notificaciones configurables al navegar por Fullscreen.
+- Mostrar notificaciones configurables al navegar por Fullscreen, con Estilos que pueden seguir los colores en vivo del tema de Playnite.
 - Registrar qué mandos participan realmente después de iniciar un juego.
 - Mostrar un overlay externo si se desconecta un mando participante.
 - Enviar una tecla de pausa de forma segura o pausar forzosamente juegos offline de manera opcional.

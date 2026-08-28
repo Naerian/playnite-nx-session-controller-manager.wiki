@@ -66,6 +66,18 @@ It measures the center and recommends a deadzone, but does not modify system or 
 
 More Tester detail: [Tester](EN-Tester).
 
+## Why don't Looks previews in Desktop settings show my Fullscreen Aniki colors?
+
+`TryFindResource` only sees the **currently loaded** Playnite theme. Fullscreen Aniki palettes exist in the Fullscreen process. Open Playnite Fullscreen with that theme active and use the Playnite menu → **Controller Manager** → **Preview notification** or **Preview overlay**.
+
+## Why does B leave the Fullscreen tester while idle?
+
+Back/B is owned by the Playnite theme (Aniki closes custom pages). Controller Manager only suppresses B **during capture**. Exit capture with **LB+RB for about 1 second**. Idle B leaving the tester is expected.
+
+## Why is there no trash icon on NarianUX / catalog looks?
+
+Catalog packs installed with **Update designs** are not user-deletable. Trash applies to **imported `.pcvisual` profiles** and to **`.csmtheme` files installed with Install creator design**. See [Creator designs](EN-Creator-Designs).
+
 ## What should a useful bug report include?
 
 Export **Advanced > Support report** and include it with Playnite mode and theme, controller model, USB/Bluetooth/dongle mode, game, remapping tools, exact reproduction steps, and expected versus actual result. The report already includes the version, anonymized session state and recent incident timeline. Add a reviewed HID diagnostic only when detection or battery is involved.

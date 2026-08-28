@@ -1,6 +1,12 @@
 # Notificaciones y overlay
 
-Los selectores separan presets del plugin, diseños importados y diseños revisados de creadores. Estos últimos pueden incluir distribución avanzada, fuentes, imágenes, bordes por estado y sonidos; mientras están activos, sus controles quedan bloqueados y atenuados visualmente. Los autores pueden consultar la [Wiki específica de Creator Themes](https://github.com/Naerian/controller-manager-creator-themes/wiki).
+Los selectores separan presets del plugin, diseños importados y diseños revisados de creadores. Estos últimos pueden incluir distribución avanzada, fuentes, imágenes, bordes por estado y sonidos; mientras están activos, sus controles quedan bloqueados y atenuados visualmente. Los autores pueden consultar la [Wiki específica de Creator Themes](https://github.com/Naerian/controller-manager-creator-themes/wiki). Las guías también están enlazadas desde **Acerca de**.
+
+**Apariencia → Estilos** es donde se eligen los looks de notificación de escritorio, pantalla completa y overlay, se sigue el color en vivo del tema de Playnite y se previsualiza cada look. Esas vistas previas usan el pack de sonido seleccionado. Los botones de aviso siguen en las subsecciones Escritorio, Pantalla completa y Overlay.
+
+**Seguir los colores del tema de Playnite activo** está encendido por defecto. Si el tema activo incluye `ControllerManager/theme-bridge.json`, las notificaciones y el overlay toman sus brushes y estilos de texto opcionales (incluidos los packs de color del tema). El layout, las imágenes y el *tamaño* de fuente del toast/overlay siguen el look elegido en Controller Manager. Sin ese archivo, el estilo no se toca. Detalle: [Puente de color del tema](https://github.com/Naerian/controller-manager-creator-themes/wiki/ES-Puente-de-Tema-Playnite).
+
+Playnite Fullscreen no abre los ajustes del plugin. Para previsualizar el tema **realmente cargado** (imprescindible para las paletas de Aniki Remake), usa el menú de Playnite → **Controller Manager** → **Vista previa de notificación** o **Vista previa del overlay**. Las vistas previas en Desktop no pueden mostrar recursos de un tema solo Fullscreen porque ese tema no está cargado.
 
 Usa **Actualizar diseños** para obtener versiones compatibles desde el catálogo oficial. También puedes instalar un archivo `.csmtheme` de confianza mediante **Instalar diseño de creador**, situado junto a las acciones de perfiles visuales. El plugin valida la compatibilidad y el contenido antes de sustituir atómicamente el diseño; no registra la instalación mediante doble clic en Windows.
 
